@@ -24,6 +24,11 @@ I'm also actively seeking collaboration opportunities. Feel free to <a href="mai
 - LLM-based Prototyping and Human-AI Interaction
 - Social and Collaborative VR
 
+## Academic Service
+
+- Student Volunteer Chair, ACM IUI 2027 Organizing Committee.
+- Regular Reviewer for CHI, CSCW, DIS, NordiCHI, Frontiers in Virtual Reality, Virtual Reality, IEEE VR, TOCHI, IJHCI, IJHCS, and HICSS.
+
 ## Awards & Honors
 
 <div style="margin-bottom: 0.55em;">
@@ -35,8 +40,3 @@ I'm also actively seeking collaboration opportunities. Feel free to <a href="mai
   Best Paper Honorable Mention,
   ACM CHI Conference on Human Factors in Computing Systems 2025.
 </div>
-
-## Academic Service
-
-- Student Volunteer Chair, ACM IUI 2027 Organizing Committee.
-- Regular Reviewer for CHI, CSCW, DIS, NordiCHI, Frontiers in Virtual Reality, Virtual Reality, IEEE VR, TOCHI, IJHCI, IJHCS, and HICSS.
