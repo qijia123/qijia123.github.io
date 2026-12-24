@@ -9,7 +9,7 @@ redirect_from:
 
 Starting in January 2027, I will join the Hong Kong University of Science and Technology (Guangzhou) as an Assistant Professor, affiliated with the [Computational Media and Arts (CMA) Thrust](https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/computational-media-and-arts/) in the Information Hub.
 
-Currently, I am a postdoctoral researcher at the University of Helsinki, where I also completed my PhD. I'm fortunate to be supervised by Giulio Jacucci. In 2025, I was an academic intern at Abraham Mhaidli's Alpaca group at the Max Planck Institute. I obtained my Bachelor's degree from Chongqing University and Master's degree from the Hong Kong Polytechnic University. My research focuses on human-AI interaction, GUI agents, and social and collaborative VR, combining empirical research with prototype design and development.
+Currently, I am a postdoctoral researcher at the University of Helsinki, where I also completed my PhD in the Department of Computer Science. I'm fortunate to be supervised by Giulio Jacucci. In 2025, I was an academic intern at Abraham Mhaidli's Alpaca group at the Max Planck Institute. I obtained my Bachelor's degree from Chongqing University and Master's degree from the Hong Kong Polytechnic University. My research focuses on human-AI interaction, GUI agents, and social and collaborative VR, combining empirical research with prototype design and development.
 
 You can find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=FYP1fmQAAAAJ&hl=en).
 
@@ -36,7 +36,7 @@ I'm also actively seeking collaboration opportunities. Feel free to <a href="mai
   ACM CHI Conference on Human Factors in Computing Systems 2025.
 </div>
 
-## Teaching & Service
+## Academic Service
 
-- Teaching Assistant, Seminar on Advanced Topics in Human Computer Interaction (University of Helsinki).
+- Student Volunteer Chair, ACM IUI 2027 Organizing Committee.
 - Regular Reviewer for CHI, CSCW, DIS, NordiCHI, Frontiers in Virtual Reality, Virtual Reality, IEEE VR, TOCHI, IJHCI, IJHCS, and HICSS.

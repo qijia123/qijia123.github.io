@@ -101,6 +101,12 @@
   }
 }
 
+div.author__avatar > img {
+  @include breakpoint($large) {
+    transform: translateX(-10px);
+  }
+}
+
 .author__content {
   display: block;
   vertical-align: top;
